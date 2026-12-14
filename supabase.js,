@@ -1,0 +1,8 @@
+
+const SUPABASE_URL = "https://ktzweeacxlmbliecfvfh.supabase.co";
+
+const SUPABASE_ANON_KEY = "AQUI_VA_TU_CLAVE_PUBLICA";
+
+window.SUPABASE_URL = SUPABASE_URL;
+window.SUPABASE_ANON_KEY = SUPABASE_ANON_KEY;
+
